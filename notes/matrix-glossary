@@ -3,7 +3,7 @@ Matrix glossary and concept questions
 GLOSSARY
 
 | Term | Definition | Where it appears |
-|---|---|---|
+|---|---|---| 
 | Homeserver | The server a client connects to. It stores user accounts and the history of every room its users are in, including copies of rooms shared with other servers. | Client to homeserver API; homeserver to database |
 | Room | A virtual space where a group communicates. Its full history is replicated on every homeserver that has a member in it, so no single server owns it. | Replicated across homeservers |
 | Event | The unit of data in Matrix. Every action in a room, such as a message or a membership change, is an event. | Inside every client request and server transaction |
